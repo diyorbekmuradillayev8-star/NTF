@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../../NFT-Home"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "2",
+		"liveServer.settings.port": 5501
+	}
+}
